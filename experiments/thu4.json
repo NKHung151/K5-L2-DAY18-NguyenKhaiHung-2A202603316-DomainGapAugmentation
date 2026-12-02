@@ -1,0 +1,17 @@
+{
+  "note": "Dán ô tô và người cắt từ simulator vào ảnh thật để tăng số vật thể, nhất là person đang thiếu.",
+  "real": 1,
+  "synth": {
+    "count": 200
+  },
+  "augment": {},
+  "offline": {
+    "copies": 1,
+    "apply_to": "real",
+    "paste_car": 3,
+    "paste_person": 2
+  },
+  "iterations": 400,
+  "imgsz": 480,
+  "freeze": 10
+}
